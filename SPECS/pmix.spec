@@ -1,5 +1,5 @@
 Name:           pmix
-Version:        2.2.4rc1
+Version:        2.2.5
 Release:        1%{?dist}
 Summary:        Process Management Interface Exascale (PMIx)
 License:        BSD
@@ -173,6 +173,10 @@ EOF
 %{_libdir}/pkgconfig/*.pc
 
 %changelog
+* Mon Oct 11 2021 Honggang Li <honli@redhat.com> - 2.2.5-1
+- Update to 2.2.5
+- Related: rhbz#2008513
+
 * Wed Jun 03 2020 Honggang Li <honli@redhat.com> - 2.2.4rc1-1
 - Update to 2.2.4rc1
 - Related: rhbz#1840596
