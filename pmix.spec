@@ -16,6 +16,10 @@ BuildRequires:  libtool
 BuildRequires:  make
 BuildRequires:  munge-devel
 BuildRequires:  perl-interpreter
+%if 0%{?el8}
+# EL8 ships platform-python by default which does not expose the interpreter
+BuildRequires:  python36
+%endif
 BuildRequires:  zlib-devel
 
 %description
